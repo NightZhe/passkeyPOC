@@ -80,3 +80,10 @@ sudo python3 server.py
 ## 授權
 
 MIT License
+
+
+## 備註
+1. server.py  
+   1. server_address = ('0.0.0.0', 443). 這個在實物上需要devops 跟開發配和在更換域名指向ip要跟著做動態替換，需要看公司專案狀況，請RD跟devOps 評估討論實作方式
+2. h5passkey.html  
+   1. const RP_ID = "example.com"; // 強制設定為父網域. 這個需要更換時也需寫在config 做成一個變數，同時做更新。需要看公司專案狀況，請RD跟devOps 評估討論實作方式
