@@ -87,3 +87,4 @@ MIT License
    1. server_address = ('0.0.0.0', 443). 這個在實物上需要devops 跟開發配和在更換域名指向ip要跟著做動態替換，需要看公司專案狀況，請RD跟devOps 評估討論實作方式
 2. h5passkey.html  
    1. const RP_ID = "example.com"; // 強制設定為父網域. 這個需要更換時也需寫在config 做成一個變數，同時做更新。需要看公司專案狀況，請RD跟devOps 評估討論實作方式
+3. 補充一下 ROR的技術可能也要請各位RD評估一下在我們現有的架構下，是否可行，或是有變形的做法Related Origin Requests  2026/04/02更新
